@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: hsl(30, 54%, 90%);
+    color: hsl(24, 5%, 18%);
+    line-height: 1.6;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.recipe-card {
+    background: white;
+    max-width: 650px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.recipe-image {
+    width: 90%;
+    margin: 1rem auto;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+}
+
+.recipe-content {
+    padding: 2rem;
+}
+
+h1 {
+    font-size: 1.8rem;
+    margin-bottom: 0.8rem;
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: hsl(14, 45%, 36%);
+}
+
+.intro {
+    margin-bottom: 1.5rem;
+}
+
+.prep-time {
+    background: hsl(330, 100%, 98%);
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.prep-time ul {
+    margin-left: 1.2rem;
+}
+
+.prep-time li {
+    margin-bottom: 0.3rem;
+    padding-left: 1.2rem;
+}
+
+.ingredients,
+.instructions {
+    margin-top: 1.2rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    padding-left: 1.2rem;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.ingredients li {
+    padding-left: 1.2rem;
+    padding-bottom: .5rem;
+}
+
+.instructions li {
+    padding-left: 1.2rem;
+    padding-bottom: .5rem;
+}
+
+.instructions li::marker {
+    font-weight: bold;
+    color: purple;
+}
+
+.prep-time li::marker,
+.ingredients li::marker {
+    font-size: .8rem;
+    color: purple;
+}
+
+.nutrition table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 0.5rem;
+}
+
+.nutrition td {
+    padding: .7rem 2rem;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.nutrition td:first-child {
+    color: hsl(24, 5%, 38%);
+}
+
+@media only screen and (max-width: 549px) {
+
+    body {
+        background-color: white;
+        border-radius: 0;
+    }
+
+    .recipe-card {
+        background: white;
+    }
+
+    .recipe-image {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        display: block;
+        border-radius: 0%;
+    }
+}
